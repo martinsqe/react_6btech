@@ -1,0 +1,45 @@
+/* usercard.css */
+
+.card {
+    width: 260px;
+    background: #1b0606;
+    border-radius: 20px;
+    padding: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.card-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+/* Save button */
+.save-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 20px;
+    background: #0d6efd;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.save-btn:hover {
+    background: #084298;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-top: 14px;
+    color: #333;
+}
